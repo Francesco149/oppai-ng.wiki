@@ -30,18 +30,3 @@ int main() {
 ```
 
 the void* handles could be forward declarations to the struct when OPPAI_IMPLEMENTATION is defined except the definition is internal so it doesn't clutter the header
-
-i also want a wrapper for the trivial case where you want pp, difficulty and parse map from file so the above example could become:
-
-```c
-#define OPPAI_IMPLEMENTATION
-#include "../oppai.c"
-
-int main() {
-  ezpp_t ez;
-  ezpp(&ez, stdin);
-  printf("%g stars\n", ez.stars.total);
-  printf("%gpp\n", ez.pp.total);
-  return 0;
-}
-```
