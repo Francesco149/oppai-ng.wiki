@@ -30,3 +30,5 @@ int main() {
 ```
 
 the void* handles could be forward declarations to the struct when OPPAI_IMPLEMENTATION is defined except the definition is internal so it doesn't clutter the header
+
+... or i could only expose ```ezpp``` and make it more flexible
