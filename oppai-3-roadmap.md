@@ -4,7 +4,7 @@ I want to move as much of the implementation details as possible out of the inte
 
 the interface would be something like
 
-```
+```c
 #define OPPAI_IMPLEMENTATION
 #include "../oppai.c"
 
@@ -33,7 +33,7 @@ the void* handles could be forward declarations to the struct when OPPAI_IMPLEME
 
 i also want a wrapper for the trivial case where you want pp, difficulty and parse map from file so the above example could become:
 
-```
+```c
 #define OPPAI_IMPLEMENTATION
 #include "../oppai.c"
 
