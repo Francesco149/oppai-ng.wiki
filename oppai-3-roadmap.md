@@ -2,7 +2,7 @@ I'm planning some major api-breaking changes for the next iteration of oppai so 
 
 I want to move as much of the implementation details as possible out of the interface, for example the parser would be a completely opaque handle, memory management facilities (array and arena_t) would be hidden and only available internally, etc. this will remove a lot of useless stuff from the top of oppai.c which is supposed to be a simple, concise self documenting interface.
 
-the interface would be something like
+the interface (when not using the ezpp interface) would be something like
 
 ```c
 #define OPPAI_IMPLEMENTATION
